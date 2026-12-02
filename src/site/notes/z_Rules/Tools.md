@@ -160,8 +160,7 @@ Artisan's Tools are each focused on crafting items and pursuing a trade. Each of
 **Utilize:** Detect a poisoned object (DC 10)
 **Craft:** Basic Poison
 
-### Thieves' Tools (5 GP)
-**Ability:** Intelligence
-**Weight:** 3 lb.
-**Utilize:** Identify a plant (DC 10)
-**Craft:** Antitoxin, Candle, Healer's Kit, *Potion of Healing*
+### Thieves' Tools (25 GP)
+**Ability:** Dexterity
+**Weight:** 1 lb.
+**Utilize:** Pick a lock (DC 15), or disarm a trap (DC 15)

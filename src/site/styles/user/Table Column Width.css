@@ -1,0 +1,16 @@
+/* Locks the table layout in both Reading View and Live Preview */
+body .markdown-preview-view.custom-table-widths table,
+body .custom-table-widths .cm-table-widget table {
+    table-layout: fixed !important;
+    width: max-content !important;
+}
+
+/* Sets every column to a flat 200px in both modes */
+body .markdown-preview-view.custom-table-widths th,
+body .markdown-preview-view.custom-table-widths td,
+body .custom-table-widths .cm-table-widget th,
+body .custom-table-widths .cm-table-widget td {
+    width: 150px !important;
+    min-width: 150px !important;
+    max-width: 150px !important;
+}

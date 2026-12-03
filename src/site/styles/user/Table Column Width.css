@@ -1,16 +1,36 @@
-/* Locks the table layout in both Reading View and Live Preview */
-body .markdown-preview-view.custom-table-widths table,
-body .custom-table-widths .cm-table-widget table {
-    table-layout: fixed !important;
-    width: max-content !important;
+/* 1. Prevent Digital Garden's layout from stretching past the viewport */
+.content {
+    min-width: 0 !important;
 }
 
-/* Sets every column to a flat 150px in both modes */
-body .markdown-preview-view.custom-table-widths th,
-body .markdown-preview-view.custom-table-widths td,
-body .custom-table-widths .cm-table-widget th,
-body .custom-table-widths .cm-table-widget td {
+/* 2. Turn the wrapper <div> into a horizontal scroll container */
+div.custom-table-widths {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+}
+
+/* 3. Keep the table fixed-layout so columns stay 150px in all browsers */
+.custom-table-widths table,
+.custom-table-widths .cm-table-widget table {
+    display: table !important;
+    table-layout: fixed !important;
+    width: 1px !important;
+    max-width: none !important;
+    border-collapse: collapse !important;
+}
+
+/* 4. Lock every column to 150px */
+.custom-table-widths th,
+.custom-table-widths td,
+.custom-table-widths .cm-table-widget th,
+.custom-table-widths .cm-table-widget td {
     width: 150px !important;
     min-width: 150px !important;
     max-width: 150px !important;
+    box-sizing: border-box !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
 }

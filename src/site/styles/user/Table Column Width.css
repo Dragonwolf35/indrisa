@@ -2,15 +2,24 @@
    CUSTOM TABLE WIDTHS & HORIZONTAL SCROLL
    ========================================== */
 
-/* 1. Digital Garden & Obsidian Reading View */
+/* 1. Scrollable container on Digital Garden & Obsidian Reading View */
 .custom-table-widths table {
     display: block !important;
     overflow-x: auto !important;
     width: max-content !important;
     max-width: 100% !important;
+    border-collapse: collapse !important;
 }
 
-/* 2. Preserve native table editing in Obsidian Live Preview */
+/* 2. Re-enable fixed table layout on thead/tbody inside the block table */
+.custom-table-widths table thead,
+.custom-table-widths table tbody {
+    display: table !important;
+    table-layout: fixed !important;
+    width: max-content !important;
+}
+
+/* 3. Preserve native table editing in Obsidian Live Preview */
 .custom-table-widths .cm-table-widget table {
     display: table !important;
     table-layout: fixed !important;
@@ -18,9 +27,19 @@
     max-width: none !important;
 }
 
-/* 3. Lock every column to 150px and force text wrapping across all modes */
-.custom-table-widths th,
-.custom-table-widths td {
+.custom-table-widths .cm-table-widget table thead {
+    display: table-header-group !important;
+    width: auto !important;
+}
+
+.custom-table-widths .cm-table-widget table tbody {
+    display: table-row-group !important;
+    width: auto !important;
+}
+
+/* 4. Lock every column to 150px across all modes */
+.custom-table-widths table th,
+.custom-table-widths table td {
     width: 150px !important;
     min-width: 150px !important;
     max-width: 150px !important;

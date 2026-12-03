@@ -1,42 +1,16 @@
-/* ==========================================
-   CUSTOM TABLE WIDTHS (OBSIDIAN + DIGITAL GARDEN)
-   ========================================== */
-
-/* 1. Digital Garden: allow horizontal scrolling on the note container */
-body.custom-table-widths .content,
-.custom-table-widths.markdown-preview-view {
-    overflow-x: auto !important;
-}
-
-/* 2. Keep the table as ONE intact fixed-layout table everywhere */
-.custom-table-widths table,
-.custom-table-widths .cm-table-widget table {
-    display: table !important;
+/* Locks the table layout in both Reading View and Live Preview */
+body .markdown-preview-view.custom-table-widths table,
+body .custom-table-widths .cm-table-widget table {
     table-layout: fixed !important;
     width: max-content !important;
-    max-width: none !important;
-    border-collapse: collapse !important;
 }
 
-.custom-table-widths table thead,
-.custom-table-widths .cm-table-widget table thead {
-    display: table-header-group !important;
-}
-
-.custom-table-widths table tbody,
-.custom-table-widths .cm-table-widget table tbody {
-    display: table-row-group !important;
-}
-
-/* 3. Lock every column to 150px across Reading View, Live Preview, and Web */
-.custom-table-widths table th,
-.custom-table-widths table td,
-.custom-table-widths .cm-table-widget th,
-.custom-table-widths .cm-table-widget td {
+/* Sets every column to a flat 150px in both modes */
+body .markdown-preview-view.custom-table-widths th,
+body .markdown-preview-view.custom-table-widths td,
+body .custom-table-widths .cm-table-widget th,
+body .custom-table-widths .cm-table-widget td {
     width: 150px !important;
     min-width: 150px !important;
     max-width: 150px !important;
-    box-sizing: border-box !important;
-    white-space: normal !important;
-    overflow-wrap: break-word !important;
 }

@@ -2,22 +2,34 @@
    CUSTOM TABLE WIDTHS & HORIZONTAL SCROLL
    ========================================== */
 
-/* 1. Locks the table layout & enables horizontal scrolling for many columns */
-body .markdown-preview-view.custom-table-widths table,
-body .custom-table-widths .cm-table-widget table,
-body main.content.custom-table-widths table {
-    display: block !important; /* Forces the table to respect container edges */
-    overflow-x: auto !important; /* Adds a clean scrollbar when columns exceed page width */
-    max-width: 100% !important; /* Prevents breaking out into the sidebars */
-    table-layout: fixed !important;
-    width: max-content !important;
+/* 1. Handle Digital Garden's table wrapper if present */
+body.custom-table-widths .table-wrapper,
+main.content.custom-table-widths .table-wrapper {
+    overflow-x: auto !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    display: block !important;
 }
 
-/* 2. Sets every column to a flat 150px across Obsidian & Digital Garden */
+/* 2. Lock table layout across Obsidian Desktop & Digital Garden */
+body .markdown-preview-view.custom-table-widths table,
+body .custom-table-widths .cm-table-widget table,
+body.custom-table-widths main.content table,
+body main.content.custom-table-widths table {
+    display: block !important;
+    overflow-x: auto !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    table-layout: fixed !important;
+}
+
+/* 3. Force flat 150px column widths */
 body .markdown-preview-view.custom-table-widths th,
 body .markdown-preview-view.custom-table-widths td,
 body .custom-table-widths .cm-table-widget th,
 body .custom-table-widths .cm-table-widget td,
+body.custom-table-widths main.content th,
+body.custom-table-widths main.content td,
 body main.content.custom-table-widths th,
 body main.content.custom-table-widths td {
     width: 150px !important;

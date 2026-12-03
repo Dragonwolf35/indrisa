@@ -1,16 +1,27 @@
-/* Locks the table layout in both Reading View and Live Preview */
+/* ==========================================
+   CUSTOM TABLE WIDTHS & HORIZONTAL SCROLL
+   ========================================== */
+
+/* 1. Locks the table layout & enables horizontal scrolling for many columns */
 body .markdown-preview-view.custom-table-widths table,
-body .custom-table-widths .cm-table-widget table {
+body .custom-table-widths .cm-table-widget table,
+body main.content.custom-table-widths table {
+    display: block !important; /* Forces the table to respect container edges */
+    overflow-x: auto !important; /* Adds a clean scrollbar when columns exceed page width */
+    max-width: 100% !important; /* Prevents breaking out into the sidebars */
     table-layout: fixed !important;
     width: max-content !important;
 }
 
-/* Sets every column to a flat 200px in both modes */
+/* 2. Sets every column to a flat 150px across Obsidian & Digital Garden */
 body .markdown-preview-view.custom-table-widths th,
 body .markdown-preview-view.custom-table-widths td,
 body .custom-table-widths .cm-table-widget th,
-body .custom-table-widths .cm-table-widget td {
+body .custom-table-widths .cm-table-widget td,
+body main.content.custom-table-widths th,
+body main.content.custom-table-widths td {
     width: 150px !important;
     min-width: 150px !important;
     max-width: 150px !important;
+    box-sizing: border-box !important;
 }

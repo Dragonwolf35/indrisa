@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/places/dungeons/z-dungeon-types/","tags":["Lore","Location"],"dg-note-properties":{"tags":["Lore","Location"],"cssclasses":["custom-table-widths"]}}
+{"dg-publish":true,"permalink":"/places/dungeons/z-dungeon-types/","tags":["Lore","Location"],"dg-note-properties":{"tags":["Lore","Location"],"cssclasses":["custom-table-widths"],"cssclass":"custom-table-widths"}}
 ---
 
 # Overview

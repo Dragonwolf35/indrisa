@@ -1,12 +1,16 @@
 ---
-{"dg-publish":true,"permalink":"/places/dungeons/z-dungeon-types/","tags":["Lore","Location"],"dg-note-properties":{"tags":["Lore","Location"],"cssclasses":["custom-table-widths"],"cssclass":"custom-table-widths"}}
+{"dg-publish":true,"permalink":"/places/dungeons/z-dungeon-types/","tags":["Lore","Location"],"dg-note-properties":{"tags":["Lore","Location"],"cssclasses":["custom-table-widths"],"cssclass":null}}
 ---
 
 # Overview
+<div class="custom-table-widths">
+
 |            Camp             |            Cave             |            Fort             |            Lair             |             Vault             |
 | :-------------------------: | :-------------------------: | :-------------------------: | :-------------------------: | :---------------------------: |
 |     ![Camp.png\|125](/img/user/z_Pictures/z_POI%20Icons/Camp.png)      |     ![Cave.png\|125](/img/user/z_Pictures/z_POI%20Icons/Cave.png)      |     ![Fort.png\|125](/img/user/z_Pictures/z_POI%20Icons/Fort.png)      |     ![Lair.png\|125](/img/user/z_Pictures/z_POI%20Icons/Lair.png)      |      ![Vault.png\|125](/img/user/z_Pictures/z_POI%20Icons/Vault.png)      |
 | [[Places/Dungeons/z_Dungeon Types#Camp\|More Information]] | [[Places/Dungeons/z_Dungeon Types#Cave\|More Information]] | [[Places/Dungeons/z_Dungeon Types#Fort\|More Information]] | [[Places/Dungeons/z_Dungeon Types#Lair\|More Information]] | [[Places/Dungeons/z_Dungeon Types#Vaultn\|More Information]] |
+
+</div>
 
 
 

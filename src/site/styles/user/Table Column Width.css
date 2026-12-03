@@ -2,38 +2,29 @@
    CUSTOM TABLE WIDTHS & HORIZONTAL SCROLL
    ========================================== */
 
-/* 1. Handle Digital Garden's table wrapper if present */
-body.custom-table-widths .table-wrapper,
-main.content.custom-table-widths .table-wrapper {
-    overflow-x: auto !important;
-    max-width: 100% !important;
-    width: 100% !important;
+/* 1. Digital Garden & Obsidian Reading View */
+.custom-table-widths table {
     display: block !important;
+    overflow-x: auto !important;
+    width: max-content !important;
+    max-width: 100% !important;
 }
 
-/* 2. Lock table layout across Obsidian Desktop & Digital Garden */
-body .markdown-preview-view.custom-table-widths table,
-body .custom-table-widths .cm-table-widget table,
-body.custom-table-widths main.content table,
-body main.content.custom-table-widths table {
-    display: block !important;
-    overflow-x: auto !important;
-    max-width: 100% !important;
-    width: 100% !important;
+/* 2. Preserve native table editing in Obsidian Live Preview */
+.custom-table-widths .cm-table-widget table {
+    display: table !important;
     table-layout: fixed !important;
+    width: max-content !important;
+    max-width: none !important;
 }
 
-/* 3. Force flat 150px column widths */
-body .markdown-preview-view.custom-table-widths th,
-body .markdown-preview-view.custom-table-widths td,
-body .custom-table-widths .cm-table-widget th,
-body .custom-table-widths .cm-table-widget td,
-body.custom-table-widths main.content th,
-body.custom-table-widths main.content td,
-body main.content.custom-table-widths th,
-body main.content.custom-table-widths td {
+/* 3. Lock every column to 150px and force text wrapping across all modes */
+.custom-table-widths th,
+.custom-table-widths td {
     width: 150px !important;
     min-width: 150px !important;
     max-width: 150px !important;
     box-sizing: border-box !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
 }

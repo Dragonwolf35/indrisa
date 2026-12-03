@@ -1,11 +1,11 @@
-/* 1. Prevent Digital Garden's layout from stretching past the viewport */
-.content {
+/* 1. Prevent Digital Garden's layout column from stretching past the screen */
+body.markdown-preview-view .content {
     min-width: 0 !important;
 }
 
-/* 2. Turn the wrapper <div> into a horizontal scroll container */
-div.custom-table-widths {
-    display: block !important;
+/* 2. Make ONLY the inner wrapper <div> scroll horizontally (never Obsidian's outer view divs) */
+.markdown-preview-section div.custom-table-widths,
+.cm-editor div.custom-table-widths {
     width: 100% !important;
     max-width: 100% !important;
     overflow-x: auto !important;

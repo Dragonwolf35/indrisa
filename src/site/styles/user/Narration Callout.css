@@ -63,7 +63,7 @@ body .callout[data-callout="narration"] .callout-content p:first-of-type::first-
     font-size: 3em !important;
     font-weight: normal !important;
     float: left !important;       /* Allows the paragraph text to wrap around the big letter */
-    line-height: 1.2 !important;  /* Keeps the giant letter from pushing the first line down */
+    line-height: 1.6 !important;  /* Keeps the giant letter from pushing the first line down */
     padding-right: 8px !important; 
     color: #4A3A2C !important;    /* Darkened accent color */
     text-transform: uppercase !important;

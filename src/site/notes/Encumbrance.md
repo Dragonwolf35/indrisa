@@ -22,3 +22,5 @@ This campaign tracks carrying capacity using Variant Encumbrance, meaning the we
 
 ### Quick Example
 A character with a Strength score of 10 becomes **Encumbered** at 51 lb, becomes **Heavily Encumbered** at 101 lb, and cannot carry more than 150 lb. Distributing heavy ore across high-Strength party members — or investing in pack mules and carts before heading into the frontier — will help keep everyone mobile on the return trip from an incursion.
+
+See this video for an example on how we will be running encumbrance: https://www.youtube.com/watch?v=koKL1wSRLpk.

@@ -1,0 +1,11 @@
+---
+{"dg-publish":true,"permalink":"/lore-tidbits/the-capital/","tags":["Lore"],"dg-note-properties":{"tags":["Lore"]}}
+---
+
+
+> [!narration] The Capital
+> Across the continent, "the Capital" is a passing title, earned strictly through endurance. Every settlement keeps its own founding name and stubborn civic pride, yet travellers and diplomats across the known lands use the phrase as shorthand for whichever city has survived the longest without falling to an incursion. In a world where maps go out of date within a single lifetime, an unbroken streak of survival carries more weight than royal bloodlines. The current capital is found in [[Places/Regions/The Scorch\|The Scorch]], the sprawling city of [[Places/Settlements/Osiria Vitgor\|Osiria Vitgor]], located in the South-Eastern area of Indrisa, as far from [[Places/Regions/Boundary-End\|Boundary-End]] as possible.
+> 
+> Whenever a city holds the record long enough, the continent's wealth and institutions naturally gravitate toward its gates. Trade guilds transfer their primary ledgers into its vaults, while displaced families build fresh timber districts against its stone walls, betting that a settlement untouched for several generations will stay safe for a few decades more. Younger towns routinely adopt the reigning Capital's coinage and trade tariffs out of sheer convenience, treating its markets as the most reliable anchor on the continent.
+> 
+> The title carries a heavy superstition, however, because no city keeps it forever. Over the centuries, several different settlements have worn the title for a generation or two before a planar tear split open nearby and forced a frantic evacuation. The moment the reigning Capital falls, the distinction quietly shifts to the next oldest surviving city, whether its residents asked for the attention or not. Citizens of the current Capital often speak the title in hushed tones, half-proud of their walls' resilience and half-convinced that holding the record only tempts the planes to break beneath their feet next.

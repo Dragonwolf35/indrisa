@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/places/regions/tide-wash-coast/","tags":["Region"],"dg-note-properties":{"tags":["Region"]}}
+{"dg-publish":true,"permalink":"/places/regions/tide-wash-coast/","tags":["Region"],"dg-note-properties":{"tags":["Region"],"cssclasses":["custom-table-widths"]}}
 ---
 
 

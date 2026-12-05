@@ -32,7 +32,7 @@ Absolute hostility. Heavy, blinding snowstorms dump feet of powder at a time, co
 
 # History
 
-> [!narration]
+> [!narration]+
 > The jagged peaks of the [[Places/Regions/Iron Spines\|Iron Spines]] offer some of the most breathtaking views on the continent, provided a traveller keeps their footing along the sheer drops and sudden mountain gales. For millennia, dwarves and dragons have shared these heights in a wary, unspoken truce. Dragons rule the crags above the cloud line while dwarves carve their halls into the stone below, both sides largely content to leave the other alone. That peace was bought in blood centuries ago, during an era when a single, monstrous wyrm terrorised the entire mountain range. With scales thick enough to turn aside standard steel and siege bolts, the beast burned entire caravans and kept earlier dwarven holds pinned beneath the rock.
 > 
 > Everything changed after an [[z_Planes of Existence/Outer Planes/Acheron\|Acheron]] incursion finally sealed in a secluded valley, leaving behind a grove of trees warped into living metal. Dwarven smiths discovered that timber felled from this grove held an unnatural density capable of splitting dragon scale. Armed with the first ironwood spears and ballista bolts, dwarven hunters ambushed the tyrant and brought it crashing down from the skies. Seeing one of the fiercest of their kind slain by mortal craft sobered the remaining dragons across the peaks. Unwilling to test their luck against ironwood weapons, they retreated above the clouds, cementing the territorial boundary that still endures.

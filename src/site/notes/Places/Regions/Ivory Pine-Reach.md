@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/places/regions/ivory-pine-reach/","tags":["Region"],"dg-note-properties":{"tags":["Region"]}}
+{"dg-publish":true,"permalink":"/places/regions/ivory-pine-reach/","tags":["Region"],"dg-note-properties":{"tags":["Region"],"cssclasses":["custom-table-widths"]}}
 ---
 
 
@@ -11,7 +11,7 @@
 > 
 > - **Travel Speed** Normal*/Slow
 > - **Weather** 0°F
-> - **Notable Settlements** [[Places/Settlements/Battleforst\|Battleforst]]
+> - **Notable Settlements** [[Places/Settlements/Battleforst (UNFINISHED)\|Battleforst (UNFINISHED)]]
 > - **Other Names** The Frozen World
 
 # Description
@@ -32,15 +32,32 @@ The forest falls completely, terrifyingly silent. The dense canopy catches the h
 
 # History
 
+> [!Narration]+ Ivory Pine-Reach's History
+> Crossing into the [[Places/Regions/Ivory Pine-Reach\|Ivory Pine-Reach]] has always delivered a violent sensory whiplash, as the blistering heat of the bordering desert abruptly shatters against a biting, sub-zero gale. Across this sprawling northern taiga, snow-drowned pale pines ring massive, deep-frozen lakes where travellers can walk directly over groaning black ice to reach scattered, frost-rimed islands.
+> 
+> For centuries, mortal settlement across the basin remained virtually impossible under the shadow of a colossal white dragon. Claiming the entire frozen wilderness as its personal hunting ground, the ancient wyrm obliterated early expeditions and kept outsiders far beyond the storm-lashed border. That iron grip ended in a single instant when a shifting planar breach snapped shut around the beast mid-flight, cleanly severing it in half and scattering its remains across the snow.
+> 
+> The tyrant's sudden death did little to make the region safer. Rival white dragons swiftly descended upon the Reach, each claiming one of the scattered islands as a stronghold while contesting the frozen channels between them. Generations of aerial ambushes and brutal clashes have kept the taiga in constant turmoil, with thrashing wyrms regularly fracturing the black ice beneath their claws.
+> 
+> Deep within one isolated pocket of this wilderness, a prolonged planar incursion from [[z_Planes of Existence/Outer Planes/Carceri\|Carceri]] has settled over a dense stand of pale pines. The trees within that specific grove retained a permanent physical mutation: Chill Bark, a rare, frost-veined timber so unnaturally cold that merely brushing against it threatens to freeze a traveller's blood. Tales of this extreme timber have drawn stubborn trappers and woodcutters onto the ice for decades, yet these opportunistic fools rarely survive more than a few weeks before sudden ice fissures or dragon skirmishes swallow them whole; if they do not become trapped by [[z_Planes of Existence/Outer Planes/Carceri\|Carceri]]'s iron chains, of course.
+
 # Locations
 ## Settlements
+<div class="custom-table-widths">
+
+|                 [[Places/Settlements/Battleforst (UNFINISHED)\|Battleforst (UNFINISHED)]]                  |
+| :---------------------------------------------: |
+|               ![Village.png](/img/user/z_Pictures/z_POI%20Icons/Village.png)               |
+| [[Places/Settlements/Battleforst (UNFINISHED)\|More Information]] |
+
+</div>
 
 ## Dungeons
+> [!narration] Dungeons
+> None yet discovered.
 
 ## Points of Interest
+> [!narration] Points of Interest
+> None yet discovered.
 
-# Travel Rules
-**Encounter Distance:** 2d8 x 10 feet
-**Foraging DC:** 20
-**Navigation DC:** 10
-**Search DC:** 10
+

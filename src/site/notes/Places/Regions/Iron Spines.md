@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/places/regions/iron-spines/","tags":["Region"],"dg-note-properties":{"tags":["Region"]}}
+{"dg-publish":true,"permalink":"/places/regions/iron-spines/","tags":["Region"],"dg-note-properties":{"tags":["Region"],"cssclasses":["custom-table-widths"]}}
 ---
 
 
@@ -32,15 +32,12 @@ Absolute hostility. Heavy, blinding snowstorms dump feet of powder at a time, co
 
 # History
 
-> [!Narration]
-> The jagged peaks of the Iron Spines offer some of the most breath-taking views on the continent, provided a traveller keeps their footing. Sheer drops and sudden mountain gales make every pass perilous, claiming anyone careless enough to lose focus near a ledge. For millennia, dwarves and dragons have shared these heights in a wary, unspoken truce. Dragons claim the highest crags above the cloud line while dwarves carve their halls into the stone below, both sides largely content to leave the other alone unless territorial pride sparks a rare clash.
+> [!narration]
+> The jagged peaks of the [[Places/Regions/Iron Spines\|Iron Spines]] offer some of the most breathtaking views on the continent, provided a traveller keeps their footing along the sheer drops and sudden mountain gales. For millennia, dwarves and dragons have shared these heights in a wary, unspoken truce. Dragons rule the crags above the cloud line while dwarves carve their halls into the stone below, both sides largely content to leave the other alone. That peace was bought in blood centuries ago, during an era when a single, monstrous wyrm terrorised the entire mountain range. With scales thick enough to turn aside standard steel and siege bolts, the beast burned entire caravans and kept earlier dwarven holds pinned beneath the rock.
 > 
-> Much like the cities of the lowlands, dwarven strongholds in the [[Places/Regions/Iron Spines\|Iron Spines]] have risen and fallen over the centuries whenever planar incursions tore open beneath the peaks. [[Places/Settlements/Wolfhaven\|Wolfhaven]] is simply the current bastion carrying the dwarven banner. Those who survive the climb to its gates are met with legendary hospitality: [[Places/Settlements/Wolfhaven\|Wolfhaven]]'s folk will readily share their hearths and nearly everything they own, drawing a hard line only at their personal weapons and their stores of ironwood.
+> Everything changed after an [[z_Planes of Existence/Outer Planes/Acheron\|Acheron]] incursion finally sealed in a secluded valley, leaving behind a grove of trees warped into living metal. Dwarven smiths discovered that timber felled from this grove held an unnatural density capable of splitting dragon scale. Armed with the first ironwood spears and ballista bolts, dwarven hunters ambushed the tyrant and brought it crashing down from the skies. Seeing one of the fiercest of their kind slain by mortal craft sobered the remaining dragons across the peaks. Unwilling to test their luck against ironwood weapons, they retreated above the clouds, cementing the territorial boundary that still endures.
 > 
-> Most visitors brave the treacherous trails primarily for [[Places/Settlements/Wolfhaven\|Wolfhaven]]'s renowned spirits, brewed from glacial meltwater and hardy alpine mosses that ward off the biting mountain chill. Even so, prospectors endlessly scour the surrounding ridges in hopes of finding where the dwarves harvest their famed ironwood.
-
->[!DM]+ Ironwood Truth
-> In truth, the metal-grained timber comes from a single hidden grove warped centuries ago during an Acheron incursion. Because extraplanar magic vanishes once a rift seals, new saplings grow only as ordinary wood, leaving [[Places/Settlements/Wolfhaven\|Wolfhaven]] with a finite, slowly shrinking supply. Quietly, the dwarves dread the day the last trunk is felled, worried that outsiders will lose a major reason to make the trek — even if the drink alone ought to be enough to keep them coming.
+> Like the cities of the lowlands, dwarven strongholds in the mountains have risen and fallen over the centuries whenever planar rifts tore open beneath the stone. [[Places/Settlements/Wolfhaven\|Wolfhaven]] is simply the current bastion carrying the dwarven banner. Those who survive the perilous climb to its gates are met with legendary hospitality: [[Places/Settlements/Wolfhaven\|Wolfhaven]]'s folk will readily share their hearths and nearly everything they own, drawing a hard line only at their personal weapons and their stores of ironwood. Most visitors make the trek primarily for [[Places/Settlements/Wolfhaven\|Wolfhaven]]'s renowned spirits, brewed from glacial meltwater and hardy alpine mosses that ward off the mountain chill, while prospectors endlessly scour the ridges hoping to locate the legendary grove, who's location is only ever shared with trusted allies of the settlement.
 
 # Locations
 ## Settlements

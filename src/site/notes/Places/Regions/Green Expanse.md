@@ -32,7 +32,7 @@ Brutal and unforgiving. Without trees to act as windbreaks, the gales drive the 
 
 # History
 
-> [!Narration] The Green Expanse's History
+> [!Narration]+ The Green Expanse's History
 > For generations, the vast grasslands of the [[Places/Regions/Green Expanse\|Green Expanse]] were defined by the volatile mountain rising along their northern border. During the height of the region's planar instability, incursions repeatedly tore open around the volcano, warping its nature to match whatever realm bled through. In some decades, the peak vented vast clouds of iridescent [[z_Planes of Existence/Inner Planes/Feywild\|Feywild]] bubbles that drifted harmlessly across the prairie; in others, it became a relentless supervolcano, choking the skies with the ash and brimstone of the [[z_Planes of Existence/Outer Planes/Nine Hells\|Nine Hells]]. Entire towns were crushed or burned away in those eras. Yet once a breach finally sealed, its extraplanar magic vanished completely, leaving behind only physical ruins and barren earth for ordinary grass and scrub to slowly reclaim.
 > 
 > Over the past several decades, the [[Places/Regions/Green Expanse\|Green Expanse]] has settled into a rare stretch of peace. The northern volcano has lain completely dormant, and planar tears have become scarce across the plains. Even so, a deep local superstition lingers. Because no other region on the continent has endured the wrath of a shifting mountain, folk across the grasslands still glance nervously at the northern horizon, treating any stray plume of cloud or distant rumble as an omen that their luck is running out.

@@ -30,4 +30,31 @@ High winds sweep off the water, kicking up massive breakers that batter coastal 
 ### Winter — Frosted Foam
 Temperatures rarely drop far below freezing thanks to the ocean's warmth, but hurricane-force sea winds drive freezing spray inland, coating cliffs, sea towers, and rigging in thick layers of salt-ice.
 
+# History
+> [!Narration]+ Tide-Wash Coast's History
+> For centuries after the Fall, the [[Places/Regions/Tide-Wash Coast\|Tide-Wash Coast]] remained an untouched barrier at the edge of [[Indrisa\|Indrisa]]. Off the sheer, harbourless cliffs of the mainland lay a single sprawling island ringed by a scattered halo of craggy islets. Incoming tides shattered against those outer rocks into a constant, blinding mist, while shifting sandbars and razor-sharp reefs tore apart any vessel that ventured near. Mainland folk looked out across the roaring surf and assumed the distant island was uninhabitable rock.
+> 
+> That isolation ended only after an incursion from [[z_Planes of Existence/Outer Planes/Arcadia\|Arcadia]] settled over the central island generations ago. Across decades of planar overlap, the breach carved orderly, stepped terraces into the rugged sea-cliffs and altered the wild coastal flora into remarkably hardy, salt-tolerant grains and tubers. When the rift finally sealed and its extraplanar magic vanished, the physical terraces and resilient crops remained behind, leaving fertile farmland clinging to the cliffs above the salt spray.
+> 
+> Years later, desperate castaways and mainlanders fleeing planar upheaval discovered a strange anomaly amidst the violent waters: a narrow, inexplicably calm passageway winding safely through the reefs and sandbars to the island's shallow coves. Drawn by the terraced cliffs and abundant harvests, pioneers raised a stubborn agricultural village at the island's centre. Over the generations, the community grew fiercely self-reliant, insulated from mainland wars by the treacherous sea. Local mariners eventually mastered the currents along that single calm stretch of water, turning a perilous crossing into a steady trade. Today, seasoned sailors make a comfortable living ferrying visitors and cargo back and forth between the mainland and the village's docks, while the surrounding reefs continue to claim anyone foolish enough to stray from the channel.
+
+
+# Locations
+## Settlements
+<div class="custom-table-widths">
+
+|                 [[Places/Settlements/Merrow Point\|Merrow Point]]                  |
+| :---------------------------------------------: |
+|               ![Village.png](/img/user/z_Pictures/z_POI%20Icons/Village.png)               |
+| [[Places/Settlements/Merrow Point\|More Information]] |
+
+</div>
+
+## Dungeons
+> [!narration] Dungeons
+> None yet discovered.
+
+## Points of Interest
+> [!narration] Points of Interest
+> None yet discovered.
 

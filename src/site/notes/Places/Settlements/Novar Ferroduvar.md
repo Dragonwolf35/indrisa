@@ -24,9 +24,21 @@ Centuries of staring into the planar scar also left a complex spiritual mark on 
 
 # Notable Characters
 
+>[!quote]+
+> 
+> <br>
+> 
+> Noneyadamn business.
+
 
 
 # Notable Locations
+
+>[!quote]+
+> 
+> <br>
+> 
+> Noneyadamn business.
 
 
 

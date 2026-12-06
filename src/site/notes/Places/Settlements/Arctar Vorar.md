@@ -4,7 +4,7 @@
 
 > [!wiki] [[Places/Settlements/Arctar Vorar\|Arctar Vorar]]
 > ###### Sun-Kissed Plateaus Village
-> ![[Actar Vorar.png\|Actar Vorar.png]]
+> ![Arctar Vorar.png](/img/user/z_Pictures/z_Settlements/Arctar%20Vorar.png)
 > 
 > ==Traits==
 > 

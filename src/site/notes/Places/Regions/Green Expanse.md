@@ -60,4 +60,3 @@ Brutal and unforgiving. Without trees to act as windbreaks, the gales drive the 
 > [!narration] Points of Interest
 > None yet discovered.
 
-

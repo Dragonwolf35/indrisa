@@ -47,4 +47,3 @@ Boundary-End is a localized apocalypse — a jagged, impossible ring surrounding
 > [!narration] Points of Interest
 > None yet discovered.
 
-

@@ -39,10 +39,6 @@ Absolute hostility. Heavy, blinding snowstorms dump feet of powder at a time, co
 > 
 > Like the cities of the lowlands, dwarven strongholds in the mountains have risen and fallen over the centuries whenever planar rifts tore open beneath the stone. [[Places/Settlements/Wolfhaven\|Wolfhaven]] is simply the current bastion carrying the dwarven banner. Those who survive the perilous climb to its gates are met with legendary hospitality: [[Places/Settlements/Wolfhaven\|Wolfhaven]]'s folk will readily share their hearths and nearly everything they own, drawing a hard line only at their personal weapons and their stores of ironwood. Most visitors make the trek primarily for [[Places/Settlements/Wolfhaven\|Wolfhaven]]'s renowned spirits, brewed from glacial meltwater and hardy alpine mosses that ward off the mountain chill, while prospectors endlessly scour the ridges hoping to locate the legendary grove, who's location is only ever shared with trusted allies of the settlement.
 
->[!DM]+ The Truth of the Incursion
-> The incursion that obliterated the astronomers' sanctuary was no random planar accident. During their decades of quiet observation, the scholars noticed a disturbing pattern in the night sky. The world's two moons, forever locked in a blinking cycle where one opens in waxing light as the other closes in waning shadow, were behaving with deliberate awareness. Piecing together years of careful charts, the astronomers uncovered the truth: those celestial bodies are unblinking surveillance eyes belonging to the Overgod, watching the fractured planes with quiet satisfaction.
-> 
-> Before the community could send word of their discovery beyond the canyon walls, the Overgod intervened directly. She tore open a targeted incursion straight atop the ziggurat, ensuring the astronomers and their observations perished before the secret of the blinking sky could ever reach the wider world. Today, gamblers throw dice inside the hollowed-out ziggurat completely unaware of why its previous tenants vanished, though fragments of their encrypted star-charts may still lie buried in the sealed vaults beneath the casino floors.
 
 # Locations
 ## Settlements
@@ -63,8 +59,3 @@ Absolute hostility. Heavy, blinding snowstorms dump feet of powder at a time, co
 > [!narration] Points of Interest
 > None yet discovered.
 
->[!DM]+ Travel Rules
-> **Encounter Distance:** 4d10 x 10 feet
-> **Foraging DC:** 20
-> **Navigation DC:** 15
-> **Search DC:** 20

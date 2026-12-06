@@ -59,4 +59,3 @@ The desert is dangerously deceptive. While the days are mild, bright, and perfec
 > [!narration] Points of Interest
 > None yet discovered.
 
-

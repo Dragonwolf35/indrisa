@@ -59,8 +59,3 @@ The plateaus see extreme temperature swings. At night, the temperature drops bel
 > [!narration] Points of Interest
 > None yet discovered.
 
->[!DM]+ Travel Rules
-> **Encounter Distance:** 4d10 x 10 feet
-> **Foraging DC:** 20
-> **Navigation DC:** 15
-> **Search DC:** 20

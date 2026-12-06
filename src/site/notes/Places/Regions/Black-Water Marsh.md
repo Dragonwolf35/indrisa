@@ -59,9 +59,3 @@ True, solid freezes are rare because the rotting vegetation generates a faint he
 ## Points of Interest
 > [!narration] Points of Interest
 > None yet discovered.
-
->[!DM]+ Travel Rules
-> **Encounter Distance:** 2d8 x 10 feet
-> **Foraging DC:** 10
-> **Navigation DC:** 15
-> **Search DC:** 20

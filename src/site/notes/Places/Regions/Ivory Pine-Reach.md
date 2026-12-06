@@ -60,4 +60,3 @@ The forest falls completely, terrifyingly silent. The dense canopy catches the h
 > [!narration] Points of Interest
 > None yet discovered.
 
-

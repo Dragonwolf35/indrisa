@@ -57,4 +57,3 @@ Temperatures rarely drop far below freezing thanks to the ocean's warmth, but hu
 ## Points of Interest
 > [!narration] Points of Interest
 > None yet discovered.
-

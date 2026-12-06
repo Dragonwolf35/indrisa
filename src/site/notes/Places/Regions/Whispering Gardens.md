@@ -59,4 +59,3 @@ Frost coats the crystalline structures, petrified vines, and evergreen canopies,
 ## Points of Interest
 > [!narration] Points of Interest
 > None yet discovered.
-

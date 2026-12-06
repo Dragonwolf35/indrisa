@@ -22,8 +22,6 @@ Rising around a spring-fed oasis deep within the dunes of [[Places/Regions/The S
 
 For generations, civic administration has rested with a coalition of established merchant houses and old oasis-founding families, whose stewardship kept the waterways flowing and the gardens thriving even during the harshest desert summers. That long era of stability has recently begun to falter. Over the past season, water levels within the central springs and canals have dropped steadily under an unexplained drought, forcing strict rationing across the outer terraces. At the same time, rumours of vengeful spirits and inexplicable phenomena inside the estates of the capital's leading families have spilled into the streets, leaving citizens anxious about what might be unravelling behind the closed doors of their rulers.
 
->[!DM]+ The Truth Behind the Drought
->  The water that has been keeping [[Places/Settlements/Osiria Vitgor\|Osiria Vitgor]] a thriving settlement is all thanks to a monster living underneath the city, feeding on citizens brought to it by a secretive cult of anonymous conspirators who rule from the shadows.
 
 # Notable Characters
 

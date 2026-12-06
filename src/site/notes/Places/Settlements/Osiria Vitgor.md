@@ -25,16 +25,21 @@ For generations, civic administration has rested with a coalition of established
 
 # Notable Characters
 
-hidden
+>[!quote]+
+> 
+> <br>
+> 
+> Noneyadamn business.
 
-<div class="custom-table-widths">
 
-|          [[Battleforst Grocer\|Battleforst Grocer]]          |          [[Battleforst Jeweller\|Battleforst Jeweller]]          |          [[Battleforst Delicatessen\|Battleforst Delicatessen]]          |          [[Battleforst Inn\|Battleforst Inn]]          |          [[Battleforst Chandler\|Battleforst Chandler]]          |          [[Battleforst Ropemaker\|Battleforst Ropemaker]]          |          [[Battleforst Mason\|Battleforst Mason]]          |          [[Battleforst Armorer\|Battleforst Armorer]]          |          [[Battleforst Pawnshop\|Battleforst Pawnshop]]          |          [[Battleforst Potter\|Battleforst Potter]]          |
-| :----------------------------------------: | :--------------------------------------: | :---------------------------------------: | :-----------------------------------: | :-----------------------------------: | :-----------------------------------: | :-----------------------------------: | :-----------------------------------: | :-----------------------------------: | :-----------------------------------: |
-|             ![[Grocer.png\|Grocer.png]]              |             ![[Jeweller.png\|Jeweller.png]]              |             ![[Delicatessen.png\|Delicatessen.png]]              |             ![[Inn.png\|Inn.png]]              |             ![[Chandler.png\|Chandler.png]]              |             ![[Ropemaker.png\|Ropemaker.png]]              |             ![[Mason.png\|Mason.png]]              |             ![[Armorer.png\|Armorer.png]]              |             ![[Pawnshop.png\|Pawnshop.png]]              |             ![[Potter.png\|Potter.png]]              |
-| [[Battleforst Grocer\|More Information]] | [[Battleforst Jeweller\|More Information]] | [[Battleforst Delicatessen\|More Information]] | [[Battleforst Inn\|More Information]] | [[Battleforst Chandler\|More Information]] | [[Battleforst Ropemaker\|More Information]] | [[Battleforst Mason\|More Information]] | [[Battleforst Armorer\|More Information]] | [[Battleforst Pawnshop\|More Information]] | [[Battleforst Potter\|More Information]] |
 
-</div>
+# Notable Locations
 
-:::
+>[!quote]+
+> 
+> <br>
+> 
+> Noneyadamn business.
+
+
 

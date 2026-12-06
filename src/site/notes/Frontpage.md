@@ -19,4 +19,4 @@
 > 
 > What is the heavy, embarrassing, or utterly useless piece of gear your assigned "hero" has forced you to carry as you all step into the dark?
 
-![Indrisa World Map.png](/img/user/z_Pictures/Indrisa%20World%20Map.png)
+![](https://cdn.imgpile.com/f/9HWv8dn_xl.png)

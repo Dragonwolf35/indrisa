@@ -22,9 +22,21 @@ To balance the competing interests of its rival colleges, civic authority was ev
 
 # Notable Characters
 
+>[!quote]+
+> 
+> <br>
+> 
+> Noneyadamn business.
+
 
 
 # Notable Locations
+
+>[!quote]+
+> 
+> <br>
+> 
+> Noneyadamn business.
 
 
 

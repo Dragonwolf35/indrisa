@@ -4,7 +4,7 @@
 
 You wanna be a sneaky-stabby little guy? Well to do that, you must take the Hide Action, fulfilling all the criteria below.
 - Succeed on a DC 15 Dexterity (Stealth) check.
-- Be [[Obscured\|Heavily Obscured]] or behind [[Cover\|Three-Quarters Cover]] or behind [[Cover\|Total Cover]].
+- Be [[z_Rules/Obscured\|Heavily Obscured]] or behind [[z_Rules/Cover\|Three-Quarters Cover]] or behind [[z_Rules/Cover\|Total Cover]].
 - Be out of sight from all creatures you are attempting to hide from.
 
 Once you have taken the Hide Action with all the criteria met, you gain the [[z_Conditions/Invisible\|Invisible]] condition.

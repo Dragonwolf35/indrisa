@@ -11,7 +11,7 @@
 > 
 > - **Travel Speed** Slow
 > - **Weather** 80°F
-> - **Notable Settlements** [[Places/Settlements/Petalfall (UNFINISHED)\|Petalfall (UNFINISHED)]]
+> - **Notable Settlements** [[Places/Settlements/Petalfall\|Petalfall]]
 > - **Other Names** Sylvan Bloom
 
 # Description
@@ -33,22 +33,22 @@ Frost coats the crystalline structures, petrified vines, and evergreen canopies,
 # History
 
 > [!Narration]+ Whispering Gardens' History
-> For centuries, the [[Places/Regions/Whispering Gardens\|Whispering Gardens]] stood as an impenetrable green barrier across the interior of [[Indrisa\|Indrisa]]. Early explorers charting the region's outer edges expected an abundant paradise, yet stepping beneath the suffocating, multi-layered canopy plunged them into a perpetual, humid emerald twilight. High-altitude winds sweeping through millions of broad leaves distorted into a constant, haunting murmur. As expedition after expedition vanished into the root-choked gloom without a trace, travellers came to believe the jungle was alive with the trapped voices of the lost.
+> For centuries, the [[Places/Regions/Whispering Gardens\|Whispering Gardens]] stood as an impenetrable green barrier across the interior of [[Lore Tidbits/Indrisa (UNFINISHED)\|Indrisa (UNFINISHED)]]. Early explorers charting the region's outer edges expected an abundant paradise, yet stepping beneath the suffocating, multi-layered canopy plunged them into a perpetual, humid emerald twilight. High-altitude winds sweeping through millions of broad leaves distorted into a constant, haunting murmur. As expedition after expedition vanished into the root-choked gloom without a trace, travellers came to believe the jungle was alive with the trapped voices of the lost.
 > 
 > Long before modern settlements appeared, an ancient stone civilisation thrived deep within the forest's heartland. That era ended violently when a catastrophic planar incursion tore open across the interior, obliterating the metropolis and gouging an immense crater into the earth before sealing shut. Over the following centuries, relentless tropical downpours filled the scarred hollow with crisp freshwater, giving birth to [[Places/Points of Interest/The Jade Basin (UNFINISHED)\|The Jade Basin (UNFINISHED)]] — the sole wide break in the canopy where open sunlight finally reached the jungle floor.
 > 
 > Later eras of planar instability left further physical marks beneath the trees. During one prolonged breach to [[z_Planes of Existence/Outer Planes/Gehenna\|Gehenna]], searing heat scorched a remote stretch of the deep woodland. When the rift eventually closed and its extraplanar magic vanished, the surviving trees retained a permanent mutation: Heatleaf, a rare, crimson-veined timber radiating an eternal, smouldering warmth to the touch. Word of this miraculous wood drew waves of fortune-hunters and wandering scholars into the emerald twilight over the generations. Yet the jungle violently resisted colonisation; vines and roots swallowed stone foundations within a decade, while toxic flora and lurking predators claimed anyone who strayed too far from open water.
 > 
-> Today, the vast majority of the [[Places/Regions/Whispering Gardens\|Whispering Gardens]] remains an untamed labyrinth of overgrown ruins and murmuring shadows. Only along the sunlit shores of [[Places/Points of Interest/The Jade Basin (UNFINISHED)\|The Jade Basin (UNFINISHED)]] has civilisation managed to endure, anchored by [[Places/Settlements/Petalfall (UNFINISHED)\|Petalfall (UNFINISHED)]] — a sanctuary of spellcasters, academics, and a sprawling cemetery raised amidst the shattered stonework of the old world, serving as the final safe threshold before the perilous hunt for Heatleaf begins.
+> Today, the vast majority of the [[Places/Regions/Whispering Gardens\|Whispering Gardens]] remains an untamed labyrinth of overgrown ruins and murmuring shadows. Only along the sunlit shores of [[Places/Points of Interest/The Jade Basin (UNFINISHED)\|The Jade Basin (UNFINISHED)]] has civilisation managed to endure, anchored by [[Places/Settlements/Petalfall\|Petalfall]] — a sanctuary of spellcasters, academics, and a sprawling cemetery raised amidst the shattered stonework of the old world, serving as the final safe threshold before the perilous hunt for Heatleaf begins.
 
 # Locations
 ## Settlements
 <div class="custom-table-widths">
 
-|                 [[Places/Settlements/Petalfall (UNFINISHED)\|Petalfall (UNFINISHED)]]                  |
+|                 [[Places/Settlements/Petalfall\|Petalfall]]                |
 | :---------------------------------------------: |
 |               ![City.png](/img/user/z_Pictures/z_POI%20Icons/City.png)               |
-| [[Places/Settlements/Petalfall (UNFINISHED)\|More Information]] |
+| [[Places/Settlements/Petalfall\|More Information]] |
 
 </div>
 

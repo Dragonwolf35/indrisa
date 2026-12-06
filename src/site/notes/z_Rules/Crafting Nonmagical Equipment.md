@@ -8,7 +8,7 @@ To craft a nonmagical item, you need tools, raw materials, and time, each of whi
 You must use the required tool to make an item and have proficiency with that tool. Anyone who helps you must also have proficiency with it.
 
 # Raw Materials
-Raw materials can be found throughout the continent or bought from the appropriate merchants. See [[Raw Materials Gathering\|Raw Materials Gathering]] for more information.
+Raw materials can be found throughout the continent or bought from the appropriate merchants. See [[z_Rules/Homebrew Rules/Raw Materials Gathering\|Raw Materials Gathering]] for more information.
 
 # Downtime Crafting
 Once you reach a settlement with access to a suitable workshop or forge, you can spend downtime turning gathered materials into gear at four times the standard pace:

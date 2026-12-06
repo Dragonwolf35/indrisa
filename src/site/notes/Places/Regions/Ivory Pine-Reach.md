@@ -11,7 +11,7 @@
 > 
 > - **Travel Speed** Normal*/Slow
 > - **Weather** 0°F
-> - **Notable Settlements** [[Places/Settlements/Battleforst (UNFINISHED)\|Battleforst (UNFINISHED)]]
+> - **Notable Settlements** [[Places/Settlements/Battleforst\|Battleforst]]
 > - **Other Names** The Frozen World
 
 # Description
@@ -45,10 +45,10 @@ The forest falls completely, terrifyingly silent. The dense canopy catches the h
 ## Settlements
 <div class="custom-table-widths">
 
-|                 [[Places/Settlements/Battleforst (UNFINISHED)\|Battleforst (UNFINISHED)]]                  |
+|                 [[Places/Settlements/Battleforst\|Battleforst]]                |
 | :---------------------------------------------: |
 |               ![Village.png](/img/user/z_Pictures/z_POI%20Icons/Village.png)               |
-| [[Places/Settlements/Battleforst (UNFINISHED)\|More Information]] |
+| [[Places/Settlements/Battleforst\|More Information]] |
 
 </div>
 

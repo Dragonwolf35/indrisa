@@ -32,7 +32,7 @@ True, solid freezes are rare because the rotting vegetation generates a faint he
 
 # History
 
-> [!narration]+
+> [!narration]+ Black-Water Marsh's History
 > Long before merchants charted its waterways, [[Places/Regions/Black-Water Marsh\|Black-Water Marsh]] earned a grim reputation as a graveyard for ambition. In the centuries following the Fall, waves of displaced folk fled into the dense cypress wetlands, hoping the tangled bogs and ink-dark rivers would shield them from lowland conflicts and planar rifts. Those early camps rarely lasted a decade. Heavy stone foundations sank rapidly into the shifting peat, while virulent swamp fevers and territorial marsh beasts drove away the few settlers who endured.
 > 
 > The marsh might have remained entirely untamed had travelling apothecaries not discovered the unmatched potency of the herbs thriving in its tannin-rich mud. Word of these rare alchemical plants triggered centuries of stubborn colonisation attempts. Wealthy guilds and desperate pioneers continually poured coin into raising timber causeways and fortified harvesting posts along the firmer ridges. Yet the swamp inevitably reclaimed its territory: planar incursions occasionally tore open in the mist to flatten isolated camps, and the relentless damp rotted even the sturdiest palisades within a generation.
@@ -45,7 +45,7 @@ True, solid freezes are rare because the rotting vegetation generates a faint he
 ## Settlements
 <div class="custom-table-widths">
 
-|          [[Places/Settlements/Silt-Cradle\|Silt-Cradle]]          |          [[Places/Settlements/Wyrdfen\|Wyrdfen]]          |
+|          [[Places/Settlements/Silt-Cradle\|Silt-Cradle]]          |          [[Places/Settlements/Wyrdfen\|Wyrdfen]]        |
 | :------------------------------: | :-----------------------------------: |
 |       ![Village.png](/img/user/z_Pictures/z_POI%20Icons/Village.png)        |           ![City.png](/img/user/z_Pictures/z_POI%20Icons/City.png)            |
 | [[Places/Settlements/Silt-Cradle\|More Information]] | [[Places/Settlements/Wyrdfen\|More Information]] |

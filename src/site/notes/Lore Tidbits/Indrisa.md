@@ -1,0 +1,9 @@
+---
+{"dg-publish":true,"permalink":"/lore-tidbits/indrisa/","tags":["Lore"],"dg-note-properties":{"tags":["Lore"]}}
+---
+
+
+>[!narration]+ Indrisa, the Surviving Continent
+> [[Lore Tidbits/Indrisa\|Indrisa]] is a vast, fractured continent shaped by stark geographic contrasts and an unpredictable planar history. Millenia ago, a cataclysm known simply as the Fall shattered the veil separating the material world from the outer planes, gouging an immense, elemental-churning crater into the borderlands of [[Places/Regions/Boundary-End\|Boundary-End]]. While that central scar remains permanently open and fiercely contested, smaller planar incursions still tear open across the wider continent without warning before eventually sealing shut. Over the ages, those shifting rifts have warped valleys, scorched fertile plains, flooded lowlands, and toppled entire civilisations.
+> 
+> Because the land itself refuses to stay still for long, almost every city and town across [[Lore Tidbits/Indrisa\|Indrisa]] is relatively young, raised atop or beside the weathered remnants of vanished predecessors. Only [[Places/Settlements/Osiria Vitgor\|Osiria Vitgor]], the oasis capital at the heart of [[Places/Regions/The Scorch\|The Scorch]], has endured unbroken since the earliest eras. Elsewhere, folk have learned to adapt to whatever terrain they claim: from the windswept grasslands of the [[Places/Regions/Green Expanse\|Green Expanse]] and the forge-lit cliffs of the [[Places/Regions/Iron Spines\|Iron Spines]] to the misty harbours of the [[Places/Regions/Tide-Wash Coast\|Tide-Wash Coast]] and the blossom-draped ruins of the [[Places/Regions/Whispering Gardens\|Whispering Gardens]]. For travellers and adventurers alike, [[Lore Tidbits/Indrisa\|Indrisa]] is a realm of hard-won footholds and lingering planar magic waiting just beyond the established roads.

@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Pirata+One&display=swap');
+
+.callout[data-callout="tavern-menu"] {
+  --menu-title-font: 'UnifrakturMaguntia', 'Old English Text MT', Georgia, serif;
+  --menu-sub-font: 'Pirata One', 'Georgia', serif;
+  --menu-body-font: var(--font-text, 'Inter', sans-serif);
+  --menu-bg: #f7f4e2;
+  --menu-border: #a8a391;
+  --menu-rule: #c9c5b4;
+  --menu-title: #990000;
+  --menu-heading: #4f4c43;
+  --menu-muted: #6e6b60;
+  --menu-text: #2b2a26;
+
+  background-color: var(--menu-bg);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%238d8979' stroke-width='1' stroke-dasharray='1.5 2'%3E%3Cpath d='M2 42 L2 2 L42 2'/%3E%3Cpath d='M7 32 L7 7 L32 7'/%3E%3Cpath d='M2 16 L16 2'/%3E%3Cpath d='M2 24 L24 2'/%3E%3Crect x='4' y='4' width='6' height='6'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%238d8979' stroke-width='1' stroke-dasharray='1.5 2'%3E%3Cg transform='translate(44,0) scale(-1,1)'%3E%3Cpath d='M2 42 L2 2 L42 2'/%3E%3Cpath d='M7 32 L7 7 L32 7'/%3E%3Cpath d='M2 16 L16 2'/%3E%3Cpath d='M2 24 L24 2'/%3E%3Crect x='4' y='4' width='6' height='6'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%238d8979' stroke-width='1' stroke-dasharray='1.5 2'%3E%3Cg transform='translate(0,44) scale(1,-1)'%3E%3Cpath d='M2 42 L2 2 L42 2'/%3E%3Cpath d='M7 32 L7 7 L32 7'/%3E%3Cpath d='M2 16 L16 2'/%3E%3Cpath d='M2 24 L24 2'/%3E%3Crect x='4' y='4' width='6' height='6'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44' fill='none' stroke='%238d8979' stroke-width='1' stroke-dasharray='1.5 2'%3E%3Cg transform='translate(44,44) scale(-1,-1)'%3E%3Cpath d='M2 42 L2 2 L42 2'/%3E%3Cpath d='M7 32 L7 7 L32 7'/%3E%3Cpath d='M2 16 L16 2'/%3E%3Cpath d='M2 24 L24 2'/%3E%3Crect x='4' y='4' width='6' height='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-position: left 7px top 7px, right 7px top 7px, left 7px bottom 7px, right 7px bottom 7px;
+  background-repeat: no-repeat;
+  background-size: 44px 44px;
+
+  color: var(--menu-text);
+  border: 1px solid var(--menu-border);
+  outline: 1px solid var(--menu-border);
+  outline-offset: -6px;
+  border-radius: 0;
+  padding: 2.25rem 2.75rem 2.5rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+  font-family: var(--menu-body-font);
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+.callout[data-callout="tavern-menu"] > .callout-title {
+  justify-content: center;
+  background: transparent;
+  padding: 0;
+  margin-bottom: 1.65rem;
+  font-family: var(--menu-title-font);
+  font-size: 2.8rem;
+  font-weight: 400;
+  line-height: 1.1;
+  color: var(--menu-title);
+}
+
+.callout[data-callout="tavern-menu"] > .callout-title .callout-title-inner {
+  font-family: var(--menu-title-font);
+  font-weight: 400;
+  color: var(--menu-title);
+}
+
+.callout[data-callout="tavern-menu"] > .callout-title .callout-icon,
+.callout[data-callout="tavern-menu"] > .callout-title .callout-fold {
+  display: none !important;
+}
+
+.callout[data-callout="tavern-menu"] > .callout-content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.4rem 2.5rem;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  overflow: visible;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"],
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-list"],
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] {
+  --callout-color: 79, 76, 67;
+  --callout-title-color: #4f4c43;
+  --callout-padding: 0;
+  --callout-title-padding: 0;
+  --callout-content-padding: 0;
+  --callout-border-width: 0;
+  --callout-radius: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  mix-blend-mode: normal;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-title,
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-title {
+  justify-content: center;
+  background: transparent;
+  border-bottom: 1px solid var(--menu-rule);
+  padding: 0 0 0.2rem 0;
+  margin-bottom: 0.45rem;
+  gap: 0;
+  font-family: var(--menu-sub-font);
+  font-size: 1.35rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--menu-heading);
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-title .callout-title-inner,
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-title .callout-title-inner {
+  font-family: var(--menu-sub-font);
+  font-size: 1.35rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  color: var(--menu-heading);
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-title .callout-icon,
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-title .callout-fold,
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-title .callout-icon,
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-title .callout-fold {
+  display: none !important;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-content {
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-content p {
+  margin: 0;
+  text-align: center;
+  font-style: italic;
+  font-size: 0.88em;
+  line-height: 1.35;
+  color: var(--menu-text);
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-content strong {
+  display: block;
+  margin-top: 0.2rem;
+  font-family: var(--menu-sub-font);
+  font-style: normal;
+  font-weight: 400;
+  font-size: 1.3em;
+  letter-spacing: 0.02em;
+  color: var(--menu-muted);
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-content strong::before {
+  content: "- ";
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="dish"] > .callout-content strong::after {
+  content: " -";
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-list"] > .callout-title {
+  display: none !important;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-list"] > .callout-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-content {
+  padding: 0;
+  margin: 0;
+  background: transparent;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-content ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  padding-inline-start: 0 !important;
+  margin-inline-start: 0 !important;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-content li {
+  text-align: center;
+  margin: 0.12rem 0;
+  padding: 0;
+  font-size: 0.92em;
+  line-height: 1.45;
+  color: var(--menu-text);
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-content .list-bullet,
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-content li::before {
+  display: none !important;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-content li strong {
+  font-family: var(--menu-sub-font);
+  font-weight: 400;
+  font-size: 1.15em;
+  color: var(--menu-muted);
+  white-space: nowrap;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-group"] > .callout-content li strong::before {
+  content: "- ";
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-list"][data-callout-metadata*="left"] {
+  grid-column: 1;
+}
+
+.callout[data-callout="tavern-menu"] .callout[data-callout="menu-list"][data-callout-metadata*="right"] {
+  grid-column: 2;
+}
+
+@media (max-width: 640px) {
+  .callout[data-callout="tavern-menu"] {
+    padding: 1.75rem 1.4rem;
+  }
+  .callout[data-callout="tavern-menu"] > .callout-content {
+    grid-template-columns: 1fr;
+  }
+}

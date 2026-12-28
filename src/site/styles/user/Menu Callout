@@ -2,8 +2,8 @@
 
 .callout[data-callout="tavern-menu"] {
   --menu-title-font: 'UnifrakturMaguntia', 'Old English Text MT', Georgia, serif;
-  --menu-sub-font: 'Pirata One', 'Georgia', serif;
-  --menu-body-font: var(--font-text, 'Inter', sans-serif);
+  --menu-sub-font: 'Book Antiqua', 'Georgia', serif;
+  --menu-body-font: var(--font-text, 'Book Antiqua', sans-serif);
   --menu-bg: #f7f4e2;
   --menu-border: #a8a391;
   --menu-rule: #c9c5b4;

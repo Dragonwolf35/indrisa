@@ -39,3 +39,5 @@ Each gathered unit adds the following weight to your pack:
     
 - **Potent Herbs:** 1 lb per unit
 
+<br>
+
